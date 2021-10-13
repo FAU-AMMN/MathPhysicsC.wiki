@@ -1,6 +1,12 @@
 # MathePhysikerC
 
-Development branch for the lecture notes.
+## Planned Structure and notes for lecture
+
+### Dynamische Systeme für DGLs
+
+### Stabilität für DGLs
+
+### Maßtheorie
 
 ## Git Workflow
 
